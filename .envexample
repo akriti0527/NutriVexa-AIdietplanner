@@ -1,0 +1,18 @@
+PORT=
+
+# MongoDB Connection
+MONGO_URI=
+
+# JWT Secret
+JWT_SECRET=
+
+# Cloudinary Configuration (optional for image hosting)
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+
+# Nutrition API (optional if integrating real APIs later)
+EDAMAM_APP_ID=your_edamam_app_id
+USDA_APP_KEY=
+
+GOOGLE_APPLICATION_CREDENTIALS=
