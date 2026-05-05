@@ -1,0 +1,15 @@
+apple_pie
+baby_back_ribs
+baklava
+banana
+burger
+caesar_salad
+cheesecake
+chicken_curry
+donuts
+fried_rice
+ice_cream
+omelette
+pizza
+samosa
+sandwich
